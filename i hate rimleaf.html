@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop Winning Rimleaf</title>
+    <style>
+        :root {
+            --bg: #0f0f0f;
+            --salt-white: #e0e0e0;
+            --toxic-green: #39ff14;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--salt-white);
+            font-family: 'Courier New', monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container { border: 2px solid var(--toxic-green); padding: 2rem; border-radius: 10px; }
+        h1 { color: var(--toxic-green); text-transform: uppercase; }
+        .reason-box { margin: 20px 0; font-size: 1.2rem; min-height: 3em; }
+        button {
+            background: transparent;
+            border: 1px solid var(--toxic-green);
+            color: var(--toxic-green);
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover { background: var(--toxic-green); color: black; }
+        .burger-stat { font-style: italic; opacity: 0.7; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚨 RIMLEAF ANTIFAN CLUB 🚨</h1>
+        <p>Imagine being so good at games it's actually cringe.</p>
+        
+        <div class="reason-box" id="reasonDisplay">
+            Click below to see why he's the worst.
+        </div>
+
+        <button onclick="generateHate()">Generate New Salt</button>
+
+        <p class="burger-stat">Annoyance Level: 10/10 <br> (Higher than a glutton at In-N-Out)</p>
+    </div>
+
+    <script>
+        const reasons = [
+            "His K/D ratio is higher than his actual social battery.",
+            "He literally doesn't know what grass feels like.",
+            "He hits 'EZ' in chat like it's a personality trait.",
+            "Winning against him is a myth, like Bigfoot or a short line at In-N-Out.",
+            "His setup probably glows brighter than his future.",
+            "He treats casual matches like the Grand Finals."
+        ];
+
+        function generateHate() {
+            const display = document.getElementById('reasonDisplay');
+            const randomReason = reasons[Math.floor(Math.random() * reasons.length)];
+            display.innerText = randomReason;
+        }
+    </script>
+</body>
+</html>
